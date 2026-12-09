@@ -1,4 +1,4 @@
-#include "window.h"
+#include "../libs/window.h"
 #include <math.h>
 
 WINDOW *win;

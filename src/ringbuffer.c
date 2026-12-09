@@ -1,5 +1,4 @@
-#include "ringbuffer.h"
-#include <math.h>
+#include "../libs/ringbuffer.h"
 #include <string.h>
 
 void init(ringbuffer *rb) {
@@ -14,7 +13,7 @@ void destroy_rb(ringbuffer *rb) {
     rb->write = 0;
 }
 
-uint write_to(ringbuffer *rb, char *src, size_t sz) {
+uint write_to(ringbuffer *rb, uchar *src, size_t sz) {
     pthread_mutex_lock(&rb->mutex);
     uint len = ring_len - (rb->write - rb->read);
     len = sz < len? sz : len;
@@ -33,7 +32,7 @@ uint write_to(ringbuffer *rb, char *src, size_t sz) {
     return len;
 }
 
-uint read_from(ringbuffer *rb, char *dest, size_t sz) {
+uint read_from(ringbuffer *rb, uchar *dest, size_t sz) {
     pthread_mutex_lock(&rb->mutex);
     uint len = rb->write - rb->read >= sz? sz : rb->write - rb->read;
 

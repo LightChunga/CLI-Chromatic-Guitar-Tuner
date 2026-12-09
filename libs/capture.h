@@ -1,5 +1,5 @@
-#ifndef process
-#define process
+#ifndef capture
+#define capture
 
 #include <alsa/asoundlib.h>
 #include "ringbuffer.h"

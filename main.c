@@ -15,13 +15,12 @@
 #include <alsa/asoundlib.h>
 #include <pthread.h>
 #include <stdbool.h>
-#include "process.h"
-#include "ringbuffer.h"
-#include "window.h"
+#include "libs/capture.h"
+#include "libs/ringbuffer.h"
+#include "libs/window.h"
 
-int main(int argc, char *argv[])
+int main()
 {
-  int i;
   int err;
   uint rate = 44100;
   format = SND_PCM_FORMAT_S16_LE;
@@ -121,7 +120,7 @@ done:
   if ((err = snd_pcm_open(&capture_handle, device, SND_PCM_STREAM_CAPTURE, 0)) < 0)
   {
     fprintf(stderr, "cannot open audio device %s (%s)\n",
-            argv[1],
+            device,
             snd_strerror(err));
     exit(1);
   }
