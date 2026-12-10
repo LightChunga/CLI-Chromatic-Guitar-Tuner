@@ -23,6 +23,6 @@
 
 ## Enjoy!
 ### References
-    - https://equalarea.com/paul/alsa-audio.html
-    - https://codeforces.com/blog/entry/111371
-    - https://musicweb.ucsd.edu/~trsmyth/analysis/Harmonic_Product_Spectrum.html
+    https://equalarea.com/paul/alsa-audio.html
+    https://codeforces.com/blog/entry/111371
+    https://musicweb.ucsd.edu/~trsmyth/analysis/Harmonic_Product_Spectrum.html
