@@ -2,7 +2,7 @@
 
 <img width="700" height="371" alt="Screenshot from 2026-12-09 22-47-39" src="https://github.com/user-attachments/assets/754c6b3a-0b89-4227-8632-1a0cfb111902" />
 
-<br/> A simple chromatic guitar tuner that let's you choose the audio input of your instrument.
+<br/> A simple ncurses chromatic guitar tuner that let's you choose the audio input of your instrument.
 
 ## How to install
 
