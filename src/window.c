@@ -53,7 +53,7 @@ void draw_note_menu(WINDOW *win, float freq, const float* nfreqs, const char* co
     {
         int i, step = 1 << 8;
         for (i = 0; step; step >>= 1)
-            if (i + step < 60 && nfreqs[i + step] <= freq)
+            if (i + step < 72 && nfreqs[i + step] <= freq)
                 i += step;
 
         i += (fabs(nfreqs[i] - freq) > fabs(nfreqs[i + 1] - freq));

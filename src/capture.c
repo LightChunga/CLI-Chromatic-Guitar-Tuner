@@ -63,6 +63,8 @@ void *to_disk(void *arg) {
 
     // Array of note frequencies in Hz (octaves 2 through 6)
     const float note_frequencies[] = {
+        //Octave 1
+        32.70f, 34.65f, 36.71f, 38.89f, 41.20f, 43.65f, 46.25f, 49.00f, 51.91f, 55.00f, 58.27f, 61.74f,
         // Octave 2
         65.41f, 69.30f, 73.42f, 77.78f, 82.41f, 87.31f, 92.50f, 98.00f, 103.83f, 110.00f, 116.54f, 123.47f,
         // Octave 3
@@ -77,6 +79,8 @@ void *to_disk(void *arg) {
 
 // Array of corresponding note names
     const char *note_names[] = {
+        // Octave 1
+        "C1", "C#1", "D1", "D#1", "E1", "F1", "F#1", "G1", "G#1", "A1", "A#1", "B1"
         // Octave 2
         "C2", "C#2", "D2", "D#2", "E2", "F2", "F#2", "G2", "G#2", "A2", "A#2", "B2",
         // Octave 3

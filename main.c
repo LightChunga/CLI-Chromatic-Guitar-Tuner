@@ -2,7 +2,6 @@
 #include <stdlib.h>
 #include <alsa/asoundlib.h>
 #include <pthread.h>
-#include <stdbool.h>
 #include "libs/capture.h"
 #include "libs/ringbuffer.h"
 #include "libs/window.h"
@@ -15,6 +14,7 @@ int main()
 
   void **hints = NULL;
   err = snd_device_name_hint(-1, "pcm", &hints);
+  
   if (err < 0)
   {
     fprintf(stderr, "snd_device_name_hint failed: %s\n", snd_strerror(err));
